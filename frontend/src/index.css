@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Primary Brand & Action Color Tokens (Elegant Dark Navy Blue) */
+  --color-primary: #0b192c;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1e293b;
+  --color-on-primary-container: #f8fafc;
+  --color-primary-fixed: #1e293b;
+  --color-primary-fixed-dim: #334155;
+
+  /* Secondary & Accent Color Tokens (Vibrant Aquamarine / Cian Aguamarina) */
+  --color-secondary: #06b6d4;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e0f2fe;
+  --color-on-secondary-container: #0369a1;
+
+  /* Tertiary Color Tokens */
+  --color-tertiary: #6366f1;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #e0e7ff;
+  --color-on-tertiary-container: #3730a3;
+
+  /* Surface & Background Tokens (Soft White #fbf8fa) */
+  --color-surface: #fbf8fa;
+  --color-on-surface: #0b192c;
+  --color-on-surface-variant: #64748b;
+
+  --color-background: #fbf8fa;
+  --color-on-background: #0b192c;
+
+  /* Container & Card Tiers (Light Gray #f5f3f4) */
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f8f6f7;
+  --color-surface-container: #f5f3f4;
+  --color-surface-container-high: #eae6e8;
+  --color-surface-container-highest: #ded8da;
+
+  /* Borders & Outlines */
+  --color-outline: #94a3b8;
+  --color-outline-variant: #e2e8f0;
+
+  /* Feedback & Error Tokens */
+  --color-error: #f43f5e;
+  --color-error-container: #ffe4e6;
+  --color-on-error: #ffffff;
+
+  /* Module Visual Coding Tokens */
+  --color-sport-emerald: #10b981;
+  --color-sport-orange: #f97316;
+  --color-training-cyan: #06b6d4;
+  --color-activities-blue: #2563eb;
+  --color-finance-pine: #0f766e;
+  --color-finance-coral: #f43f5e;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #fbf8fa;
+  color: #0b192c;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.custom-cb {
+  accent-color: #06b6d4;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "OmniLife App",
+  "description": "Comprehensive life management platform featuring fitness & sport tracking, customizable training routines, activity calendar with email and Telegram alerts, and multi-currency finance management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
